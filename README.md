@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋 I'm Bharti Merguwar
+🎓 2nd Year Computer Science Engineering Student
+💻 Currently Learning Python & Programming
+🌱 Interested in Software Development
 
-<!--
-**bharti-2007/bharti-2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### My Goals 🚀
+- Learn Python from basics
+- Improve coding skills
+- Build beginner-friendly projects
+- Explore new technologies
 
-Here are some ideas to get you started:
+### Languages & Skills
+- Python (Learning)
+- HTML (Exploring)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect with Me
+- GitHub: [bharti-2007](https://github.com/bharti-2007)
+
+⭐ Thanks for visiting my profile!
